@@ -1,0 +1,6 @@
+{
+  "name": "Annotation Ops IAA Audit Suite",
+  "description": "Multi-annotator agreement auditing, taxonomy drift isolation, and irreversible-first dataset defect triage workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

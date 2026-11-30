@@ -1,0 +1,14 @@
+[project]
+name = "annotation-ops-iaa-audit-suite"
+version = "1.0.0"
+description = "Python audit suite for multi-annotator IAA, taxonomy drift isolation, and irreversible-first defect triage."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
